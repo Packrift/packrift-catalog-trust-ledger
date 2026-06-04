@@ -1,0 +1,200 @@
+{
+  "canonical_public_ledger": "https://packrift.github.io/catalog-trust-ledger/",
+  "checksum_entries": 4938,
+  "checksum_verification_failures": [],
+  "csv_data_rows": 4854,
+  "dimension_status_count": 4,
+  "excluded_artifact_classes": [
+    ".git",
+    ".vercel",
+    "node_modules",
+    "__pycache__",
+    "data/local-qa.json",
+    "checksums.sha256 from source corpus",
+    "STATUS-*",
+    "post-publish-*",
+    "*.log",
+    "build_catalog_trust_ledger.py"
+  ],
+  "excluded_deployment_local_qa_artifact_hits": [],
+  "family_count": 13,
+  "final_repo_files": 4939,
+  "high_trust_count": 4787,
+  "html_files": 4910,
+  "image_status_count": 2,
+  "json_jsonld_files": 12,
+  "json_parse_errors": [],
+  "jsonl_rows": 4854,
+  "live_byte_parity_samples": [
+    {
+      "byte_match": true,
+      "live_sha256": "40f163190f9b48b495010cd18020a798c5b3bb52477775fd9b9677254263fc4e",
+      "local_sha256": "40f163190f9b48b495010cd18020a798c5b3bb52477775fd9b9677254263fc4e",
+      "relative_path": "index.html",
+      "status": 200,
+      "url": "https://packrift.github.io/catalog-trust-ledger/"
+    },
+    {
+      "byte_match": true,
+      "live_sha256": "6392613aded5c993ee4e777375f1510bb93c1581ad5f722ef21b952afc693e25",
+      "local_sha256": "6392613aded5c993ee4e777375f1510bb93c1581ad5f722ef21b952afc693e25",
+      "relative_path": "sitemap.xml",
+      "status": 200,
+      "url": "https://packrift.github.io/catalog-trust-ledger/sitemap.xml"
+    },
+    {
+      "byte_match": true,
+      "live_sha256": "b7a8f2ab3f6fc6b5775b4b55b19e74c9bd8cabf484f5579c8d5a6c83dac941b5",
+      "local_sha256": "b7a8f2ab3f6fc6b5775b4b55b19e74c9bd8cabf484f5579c8d5a6c83dac941b5",
+      "relative_path": "robots.txt",
+      "status": 200,
+      "url": "https://packrift.github.io/catalog-trust-ledger/robots.txt"
+    },
+    {
+      "byte_match": true,
+      "live_sha256": "8b2e844bd9a295d0a5dd347ff8dd4eee5ab8832d67249752843ba81b340dac62",
+      "local_sha256": "8b2e844bd9a295d0a5dd347ff8dd4eee5ab8832d67249752843ba81b340dac62",
+      "relative_path": "llms.txt",
+      "status": 200,
+      "url": "https://packrift.github.io/catalog-trust-ledger/llms.txt"
+    },
+    {
+      "byte_match": true,
+      "live_sha256": "9b82d473230944ee03cc4480fdc440c4e62555b242fbab1774d8f3b90021c751",
+      "local_sha256": "9b82d473230944ee03cc4480fdc440c4e62555b242fbab1774d8f3b90021c751",
+      "relative_path": "llms-full.txt",
+      "status": 200,
+      "url": "https://packrift.github.io/catalog-trust-ledger/llms-full.txt"
+    },
+    {
+      "byte_match": true,
+      "live_sha256": "20a9ee38bf266e6c9c8345f95fd211897217732a63bfb58dfa948754db11b723",
+      "local_sha256": "20a9ee38bf266e6c9c8345f95fd211897217732a63bfb58dfa948754db11b723",
+      "relative_path": "agent-manifest.json",
+      "status": 200,
+      "url": "https://packrift.github.io/catalog-trust-ledger/agent-manifest.json"
+    },
+    {
+      "byte_match": true,
+      "live_sha256": "20a9ee38bf266e6c9c8345f95fd211897217732a63bfb58dfa948754db11b723",
+      "local_sha256": "20a9ee38bf266e6c9c8345f95fd211897217732a63bfb58dfa948754db11b723",
+      "relative_path": ".well-known/agent-manifest.json",
+      "status": 200,
+      "url": "https://packrift.github.io/catalog-trust-ledger/.well-known/agent-manifest.json"
+    },
+    {
+      "byte_match": true,
+      "live_sha256": "0e6e174736addbe6720df49ea1042c58bd4a8c8a95f2bdd3ca448d77170fd206",
+      "local_sha256": "0e6e174736addbe6720df49ea1042c58bd4a8c8a95f2bdd3ca448d77170fd206",
+      "relative_path": "openapi.json",
+      "status": 200,
+      "url": "https://packrift.github.io/catalog-trust-ledger/openapi.json"
+    },
+    {
+      "byte_match": true,
+      "live_sha256": "a6ca8e54ae3549d12a4ed58388f229d30c73dc952eb6fd59633a55685a99d835",
+      "local_sha256": "a6ca8e54ae3549d12a4ed58388f229d30c73dc952eb6fd59633a55685a99d835",
+      "relative_path": "data/stats.json",
+      "status": 200,
+      "url": "https://packrift.github.io/catalog-trust-ledger/data/stats.json"
+    },
+    {
+      "byte_match": true,
+      "live_sha256": "791add0ee4aa0ec2620ff4e4e7d0ac6fd3441366023922f4baf51a74b0b1ecc4",
+      "local_sha256": "791add0ee4aa0ec2620ff4e4e7d0ac6fd3441366023922f4baf51a74b0b1ecc4",
+      "relative_path": "data/trust-ledger.jsonl",
+      "status": 200,
+      "url": "https://packrift.github.io/catalog-trust-ledger/data/trust-ledger.jsonl"
+    },
+    {
+      "byte_match": true,
+      "live_sha256": "52567e097cb562e3cb3fa2b29e9aba2d7b939981e2ac23c5736a56190799e2dc",
+      "local_sha256": "52567e097cb562e3cb3fa2b29e9aba2d7b939981e2ac23c5736a56190799e2dc",
+      "relative_path": "data/trust-ledger.csv",
+      "status": 200,
+      "url": "https://packrift.github.io/catalog-trust-ledger/data/trust-ledger.csv"
+    },
+    {
+      "byte_match": true,
+      "live_sha256": "143be6cc5ad639b5ac417b72747ee3bffa074272150d19414a78c8625c99acc1",
+      "local_sha256": "143be6cc5ad639b5ac417b72747ee3bffa074272150d19414a78c8625c99acc1",
+      "relative_path": "families/boxes/index.html",
+      "status": 200,
+      "url": "https://packrift.github.io/catalog-trust-ledger/families/boxes/"
+    },
+    {
+      "byte_match": true,
+      "live_sha256": "6ecb58aa56e26c508098c3f4b5a8cf0e5ab440ae517f1fbbd1800056696ccc9a",
+      "local_sha256": "6ecb58aa56e26c508098c3f4b5a8cf0e5ab440ae517f1fbbd1800056696ccc9a",
+      "relative_path": "product-types/boxes-corrugated/index.html",
+      "status": 200,
+      "url": "https://packrift.github.io/catalog-trust-ledger/product-types/boxes-corrugated/"
+    },
+    {
+      "byte_match": true,
+      "live_sha256": "545e5e263b2f41dd47db26c59a918d56e37cda2176e6af9889c33b713cf07970",
+      "local_sha256": "545e5e263b2f41dd47db26c59a918d56e37cda2176e6af9889c33b713cf07970",
+      "relative_path": "availability/in-stock/index.html",
+      "status": 200,
+      "url": "https://packrift.github.io/catalog-trust-ledger/availability/in-stock/"
+    },
+    {
+      "byte_match": true,
+      "live_sha256": "ed8a98794c1d4dcef1153eebb41076981a97d1b4b86df4d13e27de8b5b6c3639",
+      "local_sha256": "ed8a98794c1d4dcef1153eebb41076981a97d1b4b86df4d13e27de8b5b6c3639",
+      "relative_path": "confidence/0-95-plus/index.html",
+      "status": 200,
+      "url": "https://packrift.github.io/catalog-trust-ledger/confidence/0-95-plus/"
+    },
+    {
+      "byte_match": true,
+      "live_sha256": "26c8bea1d22ac0776f2f003634da45beac65db10c32d26f0c3da3c5367d4a274",
+      "local_sha256": "26c8bea1d22ac0776f2f003634da45beac65db10c32d26f0c3da3c5367d4a274",
+      "relative_path": "dimensions/shopify-spec-readback/index.html",
+      "status": 200,
+      "url": "https://packrift.github.io/catalog-trust-ledger/dimensions/shopify-spec-readback/"
+    },
+    {
+      "byte_match": true,
+      "live_sha256": "56beb9b8cc11d2f4d6f533194dbb76c5823ad34ab4e2b8c888406d7ce749c382",
+      "local_sha256": "56beb9b8cc11d2f4d6f533194dbb76c5823ad34ab4e2b8c888406d7ce749c382",
+      "relative_path": "images/index.html",
+      "status": 200,
+      "url": "https://packrift.github.io/catalog-trust-ledger/images/"
+    },
+    {
+      "byte_match": true,
+      "live_sha256": "1b2ed9622e30aee8eb15067172fe1129893d935adc5734376da28e33a46cbe85",
+      "local_sha256": "1b2ed9622e30aee8eb15067172fe1129893d935adc5734376da28e33a46cbe85",
+      "relative_path": "skus/10103-b8690fce/index.html",
+      "status": 200,
+      "url": "https://packrift.github.io/catalog-trust-ledger/skus/10103-b8690fce/"
+    },
+    {
+      "byte_match": true,
+      "live_sha256": "15e4fd65b528827f36691c760a96cc273000e5e48db6f56c3524ac28b2ab97fd",
+      "local_sha256": "15e4fd65b528827f36691c760a96cc273000e5e48db6f56c3524ac28b2ab97fd",
+      "relative_path": "skus/m1066-cf141bc5/index.html",
+      "status": 200,
+      "url": "https://packrift.github.io/catalog-trust-ledger/skus/m1066-cf141bc5/"
+    },
+    {
+      "byte_match": true,
+      "live_sha256": "43a6c65138b58a01326be606f5c3f0a1c889f5429ece0e3b30c4450906a3abe9",
+      "local_sha256": "43a6c65138b58a01326be606f5c3f0a1c889f5429ece0e3b30c4450906a3abe9",
+      "relative_path": "skus/ws1003-317b4583/index.html",
+      "status": 200,
+      "url": "https://packrift.github.io/catalog-trust-ledger/skus/ws1003-317b4583/"
+    }
+  ],
+  "medium_trust_count": 67,
+  "missing_sitemap_files": [],
+  "private_local_marker_hits": [],
+  "product_type_count": 24,
+  "sitemap_duplicate_count": 0,
+  "sitemap_urls_total": 4930,
+  "sitemap_urls_unique": 4930,
+  "sku_records": 4854,
+  "status": "pass",
+  "validated_at": "2026-06-04T10:57:00Z"
+}

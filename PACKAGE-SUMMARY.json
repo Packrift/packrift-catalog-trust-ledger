@@ -1,0 +1,17 @@
+{
+  "boundary": "Public catalog trust ledger corpus only; excludes local build, deployment, proof, credentials, private commerce, private freight, supplier-cost, margin, customer, order, cart, and payment artifacts.",
+  "canonical_public_ledger": "https://packrift.github.io/catalog-trust-ledger/",
+  "csv_data_rows": 4854,
+  "dimension_status_count": 4,
+  "family_count": 13,
+  "generated_at": "2026-06-04T10:57:00Z",
+  "high_trust_count": 4787,
+  "image_status_count": 2,
+  "jsonl_rows": 4854,
+  "medium_trust_count": 67,
+  "name": "Packrift Catalog Trust Ledger Source Package",
+  "product_type_count": 24,
+  "sitemap_urls": 4930,
+  "sku_records": 4854,
+  "source": "Packrift public-safe catalog-control snapshot"
+}
